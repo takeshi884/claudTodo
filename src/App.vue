@@ -6,7 +6,7 @@
           <span class="title-icon">&#10003;</span>
           ToDoリスト
         </h1>
-        <p class="subtitle">今日やること、管理しよう</p>
+        <p class="subtitle">やる事をきちんと管理！！</p>
       </header>
 
       <div class="input-area">
