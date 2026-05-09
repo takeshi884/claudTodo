@@ -14,7 +14,7 @@
           v-model="newTask"
           @keyup.enter="addTask"
           type="text"
-          placeholder="新しいタスクを入力..."
+          placeholder="新しいタスクを入力を入力してね..."
           class="task-input"
           maxlength="100"
         />
